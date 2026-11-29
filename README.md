@@ -156,7 +156,7 @@ These figures represent the current prepared dataset and its rule-based classifi
 
 ## 🏗️ Project Structure
 
-
+```text
 audit_fraud_detection/
 │
 ├── README.md
@@ -187,7 +187,7 @@ audit_fraud_detection/
     ├── schema.sql
     ├── audit_queries.sql
     └── fraud_queries.sql
-
+```
 
 ---
 
@@ -196,7 +196,7 @@ audit_fraud_detection/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/hassaniprachi/AUDITIQ-AI-Audit-Intelligence.git
 cd audit_fraud_detection
 ```
 
