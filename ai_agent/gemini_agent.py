@@ -1,4 +1,4 @@
-
+import streamlit as st
 import os
 import json
 import pandas as pd
@@ -27,11 +27,20 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 load_dotenv(BASE_DIR / ".env")
 
+# First check local .env
 API_KEY = os.getenv("GEMINI_API_KEY")
+
+# If not found, check Streamlit Cloud Secrets
+if not API_KEY:
+    try:
+        API_KEY = st.secrets["GEMINI_API_KEY"]
+    except Exception:
+        API_KEY = None
 
 if not API_KEY:
     raise ValueError(
-        "Gemini API key not found. Check your .env file."
+        "Gemini API key not found. Configure GEMINI_API_KEY "
+        "in your .env file or Streamlit Secrets."
     )
 
 client = genai.Client(api_key=API_KEY)
