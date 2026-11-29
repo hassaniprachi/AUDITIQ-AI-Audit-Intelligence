@@ -1,0 +1,101 @@
+Employee_ID,Employee_Name,Department,Branch_ID,Role
+E001,Employee_1,Operations,B016,Cashier
+E002,Employee_2,Finance,B013,Store Manager
+E003,Employee_3,Finance,B012,Sales Executive
+E004,Employee_4,Operations,B007,Cashier
+E005,Employee_5,Operations,B018,Sales Executive
+E006,Employee_6,Operations,B015,Cashier
+E007,Employee_7,Finance,B010,Sales Executive
+E008,Employee_8,Finance,B016,Cashier
+E009,Employee_9,Operations,B010,Cashier
+E010,Employee_10,Finance,B005,Finance Executive
+E011,Employee_11,Finance,B003,Finance Executive
+E012,Employee_12,Operations,B016,Finance Executive
+E013,Employee_13,Operations,B017,Finance Executive
+E014,Employee_14,Operations,B002,Store Manager
+E015,Employee_15,Operations,B018,Sales Executive
+E016,Employee_16,Sales,B008,Store Manager
+E017,Employee_17,Sales,B020,Sales Executive
+E018,Employee_18,Operations,B013,Store Manager
+E019,Employee_19,Finance,B004,Sales Executive
+E020,Employee_20,Sales,B009,Cashier
+E021,Employee_21,Operations,B017,Cashier
+E022,Employee_22,Finance,B012,Finance Executive
+E023,Employee_23,Finance,B019,Cashier
+E024,Employee_24,Finance,B001,Finance Executive
+E025,Employee_25,Sales,B010,Finance Executive
+E026,Employee_26,Sales,B004,Cashier
+E027,Employee_27,Finance,B010,Store Manager
+E028,Employee_28,Finance,B007,Finance Executive
+E029,Employee_29,Finance,B016,Sales Executive
+E030,Employee_30,Finance,B015,Store Manager
+E031,Employee_31,Sales,B010,Sales Executive
+E032,Employee_32,Operations,B004,Sales Executive
+E033,Employee_33,Finance,B004,Cashier
+E034,Employee_34,Operations,B008,Cashier
+E035,Employee_35,Operations,B006,Store Manager
+E036,Employee_36,Operations,B014,Finance Executive
+E037,Employee_37,Sales,B013,Cashier
+E038,Employee_38,Sales,B014,Finance Executive
+E039,Employee_39,Sales,B020,Cashier
+E040,Employee_40,Finance,B019,Finance Executive
+E041,Employee_41,Finance,B001,Cashier
+E042,Employee_42,Sales,B009,Sales Executive
+E043,Employee_43,Operations,B004,Cashier
+E044,Employee_44,Finance,B011,Cashier
+E045,Employee_45,Finance,B004,Store Manager
+E046,Employee_46,Operations,B016,Store Manager
+E047,Employee_47,Operations,B013,Finance Executive
+E048,Employee_48,Operations,B004,Store Manager
+E049,Employee_49,Finance,B015,Cashier
+E050,Employee_50,Operations,B010,Sales Executive
+E051,Employee_51,Operations,B005,Store Manager
+E052,Employee_52,Sales,B008,Store Manager
+E053,Employee_53,Sales,B006,Store Manager
+E054,Employee_54,Operations,B005,Finance Executive
+E055,Employee_55,Finance,B020,Cashier
+E056,Employee_56,Operations,B013,Finance Executive
+E057,Employee_57,Sales,B016,Cashier
+E058,Employee_58,Operations,B006,Finance Executive
+E059,Employee_59,Finance,B005,Cashier
+E060,Employee_60,Finance,B015,Sales Executive
+E061,Employee_61,Finance,B001,Finance Executive
+E062,Employee_62,Sales,B007,Finance Executive
+E063,Employee_63,Operations,B017,Finance Executive
+E064,Employee_64,Finance,B016,Finance Executive
+E065,Employee_65,Operations,B015,Finance Executive
+E066,Employee_66,Sales,B003,Sales Executive
+E067,Employee_67,Sales,B010,Sales Executive
+E068,Employee_68,Finance,B008,Store Manager
+E069,Employee_69,Sales,B015,Finance Executive
+E070,Employee_70,Operations,B017,Sales Executive
+E071,Employee_71,Operations,B004,Store Manager
+E072,Employee_72,Operations,B012,Sales Executive
+E073,Employee_73,Operations,B015,Cashier
+E074,Employee_74,Finance,B004,Cashier
+E075,Employee_75,Finance,B002,Finance Executive
+E076,Employee_76,Finance,B012,Sales Executive
+E077,Employee_77,Finance,B004,Cashier
+E078,Employee_78,Sales,B019,Store Manager
+E079,Employee_79,Operations,B020,Finance Executive
+E080,Employee_80,Sales,B020,Cashier
+E081,Employee_81,Sales,B007,Sales Executive
+E082,Employee_82,Operations,B012,Store Manager
+E083,Employee_83,Operations,B018,Cashier
+E084,Employee_84,Finance,B010,Store Manager
+E085,Employee_85,Operations,B009,Sales Executive
+E086,Employee_86,Sales,B014,Sales Executive
+E087,Employee_87,Finance,B005,Cashier
+E088,Employee_88,Sales,B005,Store Manager
+E089,Employee_89,Sales,B013,Finance Executive
+E090,Employee_90,Sales,B019,Store Manager
+E091,Employee_91,Operations,B014,Finance Executive
+E092,Employee_92,Finance,B003,Sales Executive
+E093,Employee_93,Finance,B017,Store Manager
+E094,Employee_94,Operations,B012,Finance Executive
+E095,Employee_95,Finance,B011,Sales Executive
+E096,Employee_96,Operations,B003,Finance Executive
+E097,Employee_97,Operations,B012,Sales Executive
+E098,Employee_98,Operations,B013,Cashier
+E099,Employee_99,Finance,B007,Finance Executive
+E100,Employee_100,Finance,B011,Store Manager

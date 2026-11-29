@@ -1,0 +1,21 @@
+Branch_ID,Branch_Name,City,Region
+B001,Pune Branch 1,Pune,West
+B002,Mumbai Branch 1,Mumbai,West
+B003,Delhi Branch 1,Delhi,North
+B004,Bangalore Branch 1,Bangalore,South
+B005,Hyderabad Branch 1,Hyderabad,South
+B006,Chennai Branch 1,Chennai,South
+B007,Kolkata Branch 1,Kolkata,East
+B008,Ahmedabad Branch 1,Ahmedabad,West
+B009,Jaipur Branch 1,Jaipur,North
+B010,Lucknow Branch 1,Lucknow,North
+B011,Pune Branch 2,Pune,West
+B012,Mumbai Branch 2,Mumbai,West
+B013,Delhi Branch 2,Delhi,North
+B014,Bangalore Branch 2,Bangalore,South
+B015,Hyderabad Branch 2,Hyderabad,South
+B016,Chennai Branch 2,Chennai,South
+B017,Kolkata Branch 2,Kolkata,East
+B018,Ahmedabad Branch 2,Ahmedabad,West
+B019,Jaipur Branch 2,Jaipur,North
+B020,Lucknow Branch 2,Lucknow,North
