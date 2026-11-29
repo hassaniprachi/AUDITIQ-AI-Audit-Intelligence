@@ -1,4 +1,9 @@
 # ◈ AUDITIQ | AI Audit Intelligence
+## 🚀 Live Demo
+
+Try AUDITIQ here:
+
+https://auditiq-ai-intelligence.streamlit.app/
 
 ### AI-Powered Financial Audit and Fraud Detection System
 
